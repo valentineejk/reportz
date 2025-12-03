@@ -1,0 +1,40 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+reportz-backend
+
+# Test files
+*_test.go
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+
+# Env files (will be provided via docker-compose)
+.env
+
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+README.md
+QUICKSTART.md
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
